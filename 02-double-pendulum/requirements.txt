@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+sympy
+torch
+# pokrenuto sa: Python 3, numpy, scipy 1.18, sympy 1.14, torch 2.15 (CPU, float64)
