@@ -42,7 +42,7 @@ Euler–Lagrangeove jednačine daju sistem M(θ)α = b(θ, ω), gde je α = dω/
 - b₂ = +m₂l₁l₂ sin Δ ω₁² − m₂gl₂ sin θ₂
 - det M = m₂l₁²l₂²(m₁ + m₂ sin²Δ) > 0
 
-Jednačine su izvedene ručno (vidi `izvodjenje/`) i nezavisno proverene SymPy-jem: SymPy kreće samo od koordinata, sam računa T, V, L i Euler–Lagrangeove jednačine, i razlika prema ručnom izvođenju je simbolički 0 (numerički 6·10⁻¹⁴ u 1000 nasumičnih stanja).
+Jednačine su izvedene ručno i nezavisno proverene SymPy-jem: SymPy kreće samo od koordinata, sam računa T, V, L i Euler–Lagrangeove jednačine, i razlika prema ručnom izvođenju je simbolički 0 (numerički 6·10⁻¹⁴ u 1000 nasumičnih stanja).
 
 Za integraciju i PINN koristi se sistem prvog reda sa stanjem y = [θ₁, θ₂, ω₁, ω₂] i ẏ = [ω₁, ω₂, α₁, α₂].
 
@@ -71,7 +71,7 @@ Kod iz uputstva je korišćen kao skela, skoro doslovno:
 - pitanja za usmenu odbranu (§15).
 
 ### Samostalno urađeno
-- ručno izvođenje T, V, L, obe Euler–Lagrangeove jednačine, M, b i det M (`izvodjenje/`);
+- ručno izvođenje T, V, L, obe Euler–Lagrangeove jednačine, M, b i det M;
 - pokretanje, provera i tumačenje svih rezultata.
 
 
